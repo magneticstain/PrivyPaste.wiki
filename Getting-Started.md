@@ -1,5 +1,4 @@
-# Getting Started
-## Preparation
+# Preparation
 Generate RSA keys to your liking using openssl (if you do not want the installation script to automatically generate them for you)
 ```bash
     # generate private key
@@ -27,7 +26,7 @@ Configure Apache how you would like. You can set it up as virtual hosts, SSL or 
     * mod_rewrite is turned on
   * Example Apache configs are show below, and should work with most installations.
 
-### Debian-based OS
+## Debian-based OS
 ```
 <IfModule mod_ssl.c>
 	<VirtualHost _default_:443>
@@ -77,7 +76,7 @@ Configure Apache how you would like. You can set it up as virtual hosts, SSL or 
 </IfModule>
 ```
 
-### CentOS-based OS
+## CentOS-based OS
 ```
 Listen 443 https
 
@@ -143,15 +142,15 @@ SSLCryptoDevice builtin
 
 Verify that PHP is installed along with the proper packages for it to work with Apache, and we should be set to install the application files.
   
-## Installation
+# Installation
 Once the public and private keys have been created, and the prereq software installed, run the installation script which will guide you through the rest of the process of setting up PrivyPaste. 
 
 The installation script can be found in the root folder of the application files and is called `install.sh`.
 
-## Configuration
+# Configuration
 After the application has been installed, we can configure it.
 
-### Database Settings
+## Database Settings
 One thing that needs configuration by the user with this application are the database settings. The file for this is located at `/opt/privypaste/web/PrivyPaste/conf/db.php`.
 Open up this file for editing and add in each field with the values for your installation. An example is included below:
 ```
@@ -162,7 +161,7 @@ Open up this file for editing and add in each field with the values for your ins
         define('DB_PASS', 'testpassword1');
 ```
 
-### PKI Settings
+## PKI Settings
 *NOTE: this step is only needed if you generated your own certificates. If you generated them via the installer, everything is already setup.*
 
 If you generated the certificates on your own, move them to the certificate folder for PrivyPaste (`/opt/privypaste/certs/`) and set the correct permissions. After that, you can either rename them
