@@ -1,6 +1,6 @@
 An HTTP API is included with PrivyPaste. This document will list the various functionalities that the API provides and how to use them.
 
-# URL Schema
+# Schema
 The URL schema followed is shown below.
 
 ```
